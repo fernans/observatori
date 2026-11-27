@@ -1,0 +1,19 @@
+﻿<!-- private IP -->
+<general title="pantallas" x="0" y="0" w="2880" h="1800" avanzar="a" retroceder="r" visible="true" server="XXX-XXX-XXX" timeout="1" >
+	<image url="fondo_negro.jpg" tecla="0" />
+	<image url="fondo_idioma.jpg" tecla="1" />
+	<video url="Parte_01_FINAL_C.avi" tecla="2" callback="." volumen="100" />
+	<image url="juego1C.swf"/>
+	<video url="Parte_02_FINAL_C.avi" callback="." volumen="100" />
+	<image url="juego2C.swf" />
+	<video url="Parte_03_FINAL_C.avi" callback="." volumen="100" />
+	<image url="juego3C.swf" tecla="J" />
+	<video url="Parte_04_FINAL_C.avi" callback="." volumen="100" />
+	<video url="Parte_01_FINAL_V.avi" tecla="3" callback="." volumen="100" />
+	<image url="juego1V.swf"/>
+	<video url="Parte_02_FINAL_V.avi" callback="." volumen="100" />
+	<image url="juego2V.swf" />
+	<video url="Parte_03_FINAL_V.avi" callback="." volumen="100" />
+	<image url="juego3V.swf" tecla="J" />
+	<video url="Parte_04_FINAL_V.avi" callback="." volumen="100" />
+</general>

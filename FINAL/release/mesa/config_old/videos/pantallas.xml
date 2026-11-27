@@ -1,0 +1,24 @@
+﻿<general title="pantallas" x="1920" y="0" w="3840" h="2400" avanzar="a" retroceder="r" visible="true" >
+	<image url="fondo_negro.jpg" tecla="0" />
+	<image url="fondo_idioma.jpg" tecla="1" />
+	<video url="Parte_01_Castellano.avi" tecla="2" callback="." volumen="100" />
+	<image url="juego1C.swf"/>
+	<video url="Parte_02_Castellano.avi" callback="." volumen="100" />
+	<image url="juego2C.swf" />
+	<video url="Parte_03_Castellano.avi" callback="." volumen="100" />
+	<image url="juego3C.swf" tecla="J" />
+	<video url="Parte_04_Castellano.avi" callback="." volumen="100" />
+	<video url="Parte_01_Castellano.avi" tecla="3" callback="." volumen="100" />
+	<image url="juego1C.swf"/>
+	<video url="Parte_02_Castellano.avi" callback="." volumen="100" />
+	<image url="juego2C.swf" />
+	<video url="Parte_03_Castellano.avi" callback="." volumen="100" />
+	<image url="juego3C.swf" tecla="J" />
+	<video url="Parte_04_Castellano.avi" callback="." volumen="100" />
+
+<video url="B_1K.MOV" tecla="U" callback="." volumen="100" />
+<video url="B_4K.MOV" tecla="I" callback="." volumen="100" />
+<video url="A_1K.MOV" tecla="O" callback="." volumen="100" />
+<video url="A_4K.MOV" tecla="P" callback="." volumen="100" />
+
+</general>

@@ -1,0 +1,1 @@
+@start videoPlayer.exe ajuste.xml

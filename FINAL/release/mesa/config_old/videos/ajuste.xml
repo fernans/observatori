@@ -1,0 +1,3 @@
+﻿<general title="pantallas" x="1920" y="0" w="3840" h="2400" avanzar="a" retroceder="r" visible="true" >
+	<image url="compo.jpg" tecla="0" />
+</general>
