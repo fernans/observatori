@@ -1,0 +1,29 @@
+Escena oficina:
+
+Tamaño Fondo:
+3600x1812
+
+Mujer Ascensor (3_1)
+
+Tamaño: 160x240
+Posición: 2428,860
+
+Hombre con frio (3_2)
+
+Tamaño: 180x260
+Posicion:3400,863
+
+Hombre basura (3_3)
+
+Tam: 150x200
+Pos: 2180,2013
+
+Mujer Agua (3_4)
+
+Tam: 140x200
+Pos: 340,886
+
+Aire Acondicionado (3_5)
+
+Tam: 90x90
+Pos: 852,872

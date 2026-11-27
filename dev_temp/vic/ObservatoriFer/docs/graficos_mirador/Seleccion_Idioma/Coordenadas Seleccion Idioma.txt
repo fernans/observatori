@@ -1,0 +1,26 @@
+Escena Seleccion Idioma
+
+Tamaño Fondo:
+3600x1812
+
+Prop 01 - Castellano_01
+
+Tamaño: 193x193
+Posición: 395,809
+
+Prop 02 - Valenciano_01
+
+Tamaño: 193x193
+Posición: 1256,809
+
+Prop 01 - Castellano_02
+
+Tamaño: 193x193
+Posición: 2160,809
+
+Prop 02 - Valenciano_02
+
+Tamaño: 193x193
+Posición: 3021,809
+
+

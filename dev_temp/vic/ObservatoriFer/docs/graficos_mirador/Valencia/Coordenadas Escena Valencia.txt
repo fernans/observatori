@@ -1,0 +1,29 @@
+Escena Valencia:
+
+Tamaño Fondo:
+3600x1812
+
+Coche_Humo
+
+Tamaño: 150x150
+Posición: 714,781
+
+Ruedas_desinchadas
+
+Tamaño: 350x140
+Posicion:1079,806
+
+Bmw_descapotable
+
+Tam: 226x152
+Pos: 1543,766
+
+Todo_Terreno
+
+Tam: 296x216
+Pos: 2484,703
+
+Chico_llaves_con_sombra
+
+Tam: 146x200
+Pos: 3139,763

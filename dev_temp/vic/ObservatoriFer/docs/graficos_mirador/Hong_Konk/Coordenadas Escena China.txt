@@ -1,0 +1,29 @@
+Escena China Fabrica
+
+Tamaño Fondo:
+3600x1812
+
+chino gotera
+
+Tamaño: 160x190
+Posición: 25,779
+
+Maquina elevadora
+
+Tamaño: 180x210
+Posicion:883,761
+
+Cubo de agua
+
+Tam: 120x140
+Pos: 1505,830
+
+bombeando aceite
+
+Tam: 250x250
+Pos: 1843,785
+
+barriendo
+
+Tam: 270x250
+Pos: 2803,801 

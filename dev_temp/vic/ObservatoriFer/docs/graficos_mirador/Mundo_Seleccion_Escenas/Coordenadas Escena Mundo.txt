@@ -1,0 +1,29 @@
+Escena Mundo, Intro selección de escenas:
+
+Tamaño Fondo:
+3600x1812
+
+San Francisco
+
+Tamaño: 255x256
+Posición: 240,784
+
+Sao Paulo
+
+Tamaño: 255x256
+Posicion:1234,816
+
+Toronto
+
+Tamaño: 255x256
+Pos: 674,730
+
+Valencia
+
+Tamaño: 255x256
+Pos: 1800,770
+
+Hong Kong
+
+Tamaño: 255x256
+Pos: 2782,758

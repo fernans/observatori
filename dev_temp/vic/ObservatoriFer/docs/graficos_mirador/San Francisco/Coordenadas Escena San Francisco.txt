@@ -1,0 +1,29 @@
+Escena San Francisco
+
+Tamaño Fondo:
+3600x1812
+
+calor
+
+Tamaño: 350x200
+Posición: 264,756
+
+cocinando
+
+Tamaño: 180x380
+Posicion:2510,702
+
+Nevera
+
+Tam: 150x220
+Pos: 2077,745
+
+niña_dientes
+
+Tam: 140x320
+Pos: 2994,742
+
+niño
+
+Tam: 260x220
+Pos: 1041,900 

@@ -1,0 +1,29 @@
+Escena Sao Paulo
+
+Tamaño Fondo:
+3600x1812
+
+Prop 01 - Mudanza
+
+Tamaño: 220x180
+Posición: 616,819
+
+Prop 02 - Cambiando bombilla
+
+Tamaño: 220x200
+Posicion:1034,781
+
+Prop 03 - Comiendo fruta
+
+Tam: 190x230
+Pos: 1682,772
+
+Prop 04 - Tirando Basura
+
+Tam: 130x150
+Pos: 2165,834
+
+Prop 05 - Pintando Pared
+
+Tam: 80x200
+Pos: 3087,814 
