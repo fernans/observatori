@@ -1,0 +1,18 @@
+﻿<general title="pantallas" x="0" y="400" w="384" h="240" avanzar="a" retroceder="r" visible="true"  >
+	<image url="espera.jpg" tecla="0" />
+	<image url="idioma.jpg" tecla="1" />
+	<video url="video1C.avi" volumen="100" tecla="2" callback="." />
+	<image url="juego1C.swf" tecla="q" />
+	<video url="video1C.avi" volumen="100" callback="." />
+	<image url="juego2C.swf" />
+	<video url="video1C.avi" volumen="100" callback="." />
+	<image url="juego3C.swf" />
+	<video url="video1C.avi" volumen="100" callback="." />
+	<video url="video1C.avi" volumen="100" tecla="3" callback="." />
+	<image url="juego1V.swf" />
+	<video url="video1C.avi" volumen="100" callback="." />
+	<image url="juego2V.swf" />
+	<video url="video1C.avi" volumen="100" callback="." />
+	<image url="juego3V.swf" />
+	<video url="video1C.avi" volumen="100" callback="." />
+</general>
